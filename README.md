@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Aman07singh6174/leetcode-v2/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Aman07singh6174/leetcode-v2/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/Aman07singh6174/leetcode-v2/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/Aman07singh6174/leetcode-v2/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2747-count-zero-request-servers](https://github.com/Aman07singh6174/leetcode-v2/tree/master/2747-count-zero-request-servers) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/Aman07singh6174/leetcode-v2/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/Aman07singh6174/leetcode-v2/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
@@ -34,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/Aman07singh6174/leetcode-v2/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Aman07singh6174/leetcode-v2/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/Aman07singh6174/leetcode-v2/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Aman07singh6174/leetcode-v2/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Aman07singh6174/leetcode-v2/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3754-concatenate-non-zero-digits-and-multiply-by-sum-i](https://github.com/Aman07singh6174/leetcode-v2/tree/master/3754-concatenate-non-zero-digits-and-multiply-by-sum-i) |
@@ -192,6 +194,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Number Theory
 |  |
 | ------- |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/Aman07singh6174/leetcode-v2/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Aman07singh6174/leetcode-v2/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Rolling Hash
 |  |
@@ -237,4 +240,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3620-network-recovery-pathways](https://github.com/Aman07singh6174/leetcode-v2/tree/master/3620-network-recovery-pathways) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/Aman07singh6174/leetcode-v2/tree/master/1979-find-greatest-common-divisor-of-array) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/Aman07singh6174/leetcode-v2/tree/master/1979-find-greatest-common-divisor-of-array) |
 <!---LeetCode Topics End-->
