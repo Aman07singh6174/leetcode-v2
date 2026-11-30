@@ -6,10 +6,7 @@ class Cashier:
         self.discount = discount
         self.count = 0
 
-        self.price_map = {}
-
-        for i in range(len(products)):
-            self.price_map[products[i]] = prices[i]
+        self.price_map = dict(zip(products, prices))
 
     def getBill(self, product: List[int], amount: List[int]) -> float:
 
@@ -17,8 +14,8 @@ class Cashier:
 
         bill = 0
 
-        for i in range(len(product)):
-            bill += self.price_map[product[i]] * amount[i]
+        for p, a in zip(product, amount):
+            bill += self.price_map[p] * a
 
         if self.count % self.n == 0:
             bill = bill * (100 - self.discount) / 100
