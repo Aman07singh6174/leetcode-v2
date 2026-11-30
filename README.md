@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1267-count-servers-that-communicate](https://github.com/Aman07singh6174/leetcode-v2/tree/master/1267-count-servers-that-communicate) |
+| [1301-number-of-paths-with-max-score](https://github.com/Aman07singh6174/leetcode-v2/tree/master/1301-number-of-paths-with-max-score) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Aman07singh6174/leetcode-v2/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/Aman07singh6174/leetcode-v2/tree/master/1357-apply-discount-every-n-orders) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Aman07singh6174/leetcode-v2/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -84,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1267-count-servers-that-communicate](https://github.com/Aman07singh6174/leetcode-v2/tree/master/1267-count-servers-that-communicate) |
+| [1301-number-of-paths-with-max-score](https://github.com/Aman07singh6174/leetcode-v2/tree/master/1301-number-of-paths-with-max-score) |
 ## Counting
 |  |
 | ------- |
@@ -109,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0032-longest-valid-parentheses](https://github.com/Aman07singh6174/leetcode-v2/tree/master/0032-longest-valid-parentheses) |
 | [0115-distinct-subsequences](https://github.com/Aman07singh6174/leetcode-v2/tree/master/0115-distinct-subsequences) |
 | [0678-valid-parenthesis-string](https://github.com/Aman07singh6174/leetcode-v2/tree/master/0678-valid-parenthesis-string) |
+| [1301-number-of-paths-with-max-score](https://github.com/Aman07singh6174/leetcode-v2/tree/master/1301-number-of-paths-with-max-score) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Aman07singh6174/leetcode-v2/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/Aman07singh6174/leetcode-v2/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3620-network-recovery-pathways](https://github.com/Aman07singh6174/leetcode-v2/tree/master/3620-network-recovery-pathways) |
