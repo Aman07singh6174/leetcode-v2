@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [1260-shift-2d-grid](https://github.com/Aman07singh6174/leetcode-v2/tree/master/1260-shift-2d-grid) |
 | [1267-count-servers-that-communicate](https://github.com/Aman07singh6174/leetcode-v2/tree/master/1267-count-servers-that-communicate) |
 | [1288-remove-covered-intervals](https://github.com/Aman07singh6174/leetcode-v2/tree/master/1288-remove-covered-intervals) |
 | [1301-number-of-paths-with-max-score](https://github.com/Aman07singh6174/leetcode-v2/tree/master/1301-number-of-paths-with-max-score) |
@@ -95,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [1260-shift-2d-grid](https://github.com/Aman07singh6174/leetcode-v2/tree/master/1260-shift-2d-grid) |
 | [1267-count-servers-that-communicate](https://github.com/Aman07singh6174/leetcode-v2/tree/master/1267-count-servers-that-communicate) |
 | [1301-number-of-paths-with-max-score](https://github.com/Aman07singh6174/leetcode-v2/tree/master/1301-number-of-paths-with-max-score) |
 ## Counting
@@ -109,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [1260-shift-2d-grid](https://github.com/Aman07singh6174/leetcode-v2/tree/master/1260-shift-2d-grid) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/Aman07singh6174/leetcode-v2/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Aman07singh6174/leetcode-v2/tree/master/2243-calculate-digit-sum-of-a-string) |
 ## Ordered Set
